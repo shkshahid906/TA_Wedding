@@ -618,6 +618,18 @@ body.intro-active .scroll-indicator,
   text-shadow: 0 1px 1px rgba(255, 250, 240, 0.9);
 }
 
+.couple-lineage {
+  display: block;
+  max-width: 34ch;
+  margin-top: -0.15rem;
+  font-family: "Cormorant Garamond", Georgia, serif;
+  font-size: clamp(0.84rem, 0.72rem + 0.55vw, 1.05rem);
+  font-style: italic;
+  font-weight: 500;
+  line-height: 1.35;
+  color: #6b512e;
+}
+
 .couple-with {
   display: inline-flex;
   align-items: center;
