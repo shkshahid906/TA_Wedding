@@ -393,23 +393,27 @@ body.intro-active .header-logo-wrap {
   flex-direction: column;
   align-items: center;
   gap: 0.22rem;
-  padding: 0.35rem 0.85rem;
-  border: 0;
-  background: transparent;
-  color: #5c4322;
+  padding: 0.45rem 1.15rem;
+  border-radius: 999px;
+  border: 1px solid rgba(180, 134, 45, 0.45);
+  background: rgba(255, 250, 240, 0.72);
+  box-shadow: 0 4px 16px rgba(107, 83, 53, 0.16);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  color: #4a351a;
   cursor: pointer;
-  opacity: 0.88;
+  opacity: 0.96;
   transition: opacity 0.9s ease 0.55s, transform 0.9s ease 0.55s;
   -webkit-tap-highlight-color: transparent;
 }
 
 .scroll-indicator__text {
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 0.72rem;
+  font-size: 0.74rem;
   font-weight: 600;
   letter-spacing: 0.24em;
   text-transform: uppercase;
-  color: #5c4322;
+  color: #4a351a;
 }
 
 .scroll-indicator__arrow {
